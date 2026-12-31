@@ -1,0 +1,18 @@
+{
+  "name": "creatoros-cli",
+  "version": "1.4.2",
+  "description": "A lightweight Creator OS HTTP client for AI agents and terminals.",
+  "license": "MIT",
+  "homepage": "https://creatoros.com.cn/",
+  "repository": { "type": "git", "url": "git+https://github.com/litich001/creatoros-cli.git" },
+  "bugs": { "url": "https://github.com/litich001/creatoros-cli/issues" },
+  "type": "module",
+  "engines": { "node": "^20.0.0 || >=22.0.0" },
+  "bin": { "creatoros": "./bin/creatoros.mjs" },
+  "files": ["bin/", "src/", "docs/", "examples/", "README.en.md", "CHANGELOG.md", "SECURITY.md", "CONTRIBUTING.md"],
+  "scripts": {
+    "test": "node --test",
+    "audit:oss": "node scripts/audit-oss.mjs"
+  },
+  "keywords": ["creator-os", "cli", "http-client", "agents"]
+}
